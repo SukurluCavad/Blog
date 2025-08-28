@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Javad\\source\\repos\\BlogApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|c:\\users\\javad\\source\\repos\\blogapi\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|solutionrelative:controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|c:\\users\\javad\\source\\repos\\blogapi\\dto\\postdto\\resultpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|solutionrelative:dto\\postdto\\resultpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|c:\\users\\javad\\source\\repos\\blogapi\\dto\\commentdto\\resultcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|solutionrelative:dto\\commentdto\\resultcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|c:\\users\\javad\\source\\repos\\blogapi\\dto\\commentdto\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|solutionrelative:dto\\commentdto\\createcommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|c:\\users\\javad\\source\\repos\\blogapi\\dto\\commentdto\\updatecommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|solutionrelative:dto\\commentdto\\updatecommentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|c:\\users\\javad\\source\\repos\\blogapi\\dto\\postdto\\createpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|solutionrelative:dto\\postdto\\createpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|c:\\users\\javad\\source\\repos\\blogapi\\dto\\postdto\\updatepostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|solutionrelative:dto\\postdto\\updatepostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|c:\\users\\javad\\source\\repos\\blogapi\\models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|solutionrelative:models\\comment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|c:\\users\\javad\\source\\repos\\blogapi\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E0AADC1-9D43-4A71-AD4E-8867AA930790}|BlogApi.csproj|solutionrelative:models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateCommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\CommentDto\\UpdateCommentDto.cs",
+              "RelativeDocumentMoniker": "DTO\\CommentDto\\UpdateCommentDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\CommentDto\\UpdateCommentDto.cs",
+              "RelativeToolTip": "DTO\\CommentDto\\UpdateCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:34:19.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdatePostDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\PostDto\\UpdatePostDto.cs",
+              "RelativeDocumentMoniker": "DTO\\PostDto\\UpdatePostDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\PostDto\\UpdatePostDto.cs",
+              "RelativeToolTip": "DTO\\PostDto\\UpdatePostDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:51:38.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\BlogApi\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\BlogApi\\Controllers\\PostController.cs",
+              "RelativeToolTip": "Controllers\\PostController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:39:04.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResultPostDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\PostDto\\ResultPostDto.cs",
+              "RelativeDocumentMoniker": "DTO\\PostDto\\ResultPostDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\PostDto\\ResultPostDto.cs",
+              "RelativeToolTip": "DTO\\PostDto\\ResultPostDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:33:14.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreatePostDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\PostDto\\CreatePostDto.cs",
+              "RelativeDocumentMoniker": "DTO\\PostDto\\CreatePostDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\PostDto\\CreatePostDto.cs",
+              "RelativeToolTip": "DTO\\PostDto\\CreatePostDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:33:10.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateCommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\CommentDto\\CreateCommentDto.cs",
+              "RelativeDocumentMoniker": "DTO\\CommentDto\\CreateCommentDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\CommentDto\\CreateCommentDto.cs",
+              "RelativeToolTip": "DTO\\CommentDto\\CreateCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:32:49.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResultCommentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\CommentDto\\ResultCommentDto.cs",
+              "RelativeDocumentMoniker": "DTO\\CommentDto\\ResultCommentDto.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\BlogApi\\DTO\\CommentDto\\ResultCommentDto.cs",
+              "RelativeToolTip": "DTO\\CommentDto\\ResultCommentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:32:44.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Comment.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\BlogApi\\Models\\Comment.cs",
+              "RelativeDocumentMoniker": "Models\\Comment.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\BlogApi\\Models\\Comment.cs",
+              "RelativeToolTip": "Models\\Comment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:32:13.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\Javad\\source\\repos\\BlogApi\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "Models\\Post.cs",
+              "ToolTip": "C:\\Users\\Javad\\source\\repos\\BlogApi\\Models\\Post.cs",
+              "RelativeToolTip": "Models\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T19:32:07.883Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
